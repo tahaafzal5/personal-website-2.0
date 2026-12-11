@@ -28,6 +28,13 @@ function ReleaseNotes() {
             </ul>
 
             <div>
+                <p className="version">v26.4.2</p>
+                <ul>
+                    <li>Added a page for books I have read in 2026.</li>
+                </ul>
+            </div>
+
+            <div>
                 <p className="version">v26.4.1</p>
                 <ul>
                     <li>Updated resume.</li>

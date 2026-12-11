@@ -32,6 +32,10 @@ function Writings() {
             </blockquote>
 
             <ul className="writings-list">
+                <li className="list-date">December 11, 2026</li>
+                {/* TODO: look at how to append path to the current path instead of hard-coding */}
+                <li className="list-title"><a href="/#/writings/books-read-2026">Books Read in 2026</a></li>
+
                 <li className="list-date">December 19, 2025</li>
                 {/* TODO: look at how to append path to the current path instead of hard-coding */}
                 <li className="list-title"><a href="/#/writings/books-read-2025">Books Read in 2025</a></li>
