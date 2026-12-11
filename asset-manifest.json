@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.e153a6af.css",
-    "main.js": "/static/js/main.e4854517.js",
+    "main.js": "/static/js/main.291bebe1.js",
     "react-syntax-highlighter/refractor-core-import.js": "/static/js/react-syntax-highlighter/refractor-core-import.cc6277a2.chunk.js",
     "react-syntax-highlighter_languages_refractor_abap.js": "/static/js/react-syntax-highlighter_languages_refractor_abap.5aedfaac.chunk.js",
     "react-syntax-highlighter_languages_refractor_abnf.js": "/static/js/react-syntax-highlighter_languages_refractor_abnf.4dcd7352.chunk.js",
@@ -294,13 +294,22 @@
     "static/media/viva3d-apple-store.PNG": "/static/media/viva3d-apple-store.9191cbbe6daa8f85501d.PNG",
     "static/media/exitWest.png": "/static/media/exitWest.60f7e638da094d55a655.png",
     "static/media/make-something-wonderful.png": "/static/media/make-something-wonderful.6a8e63d478fa8c49b67e.png",
+    "static/media/greenlights.jpg": "/static/media/greenlights.239c1314a26e7a95f6e7.jpg",
+    "static/media/the-secret-life-of-groceries.jpg": "/static/media/the-secret-life-of-groceries.e097ea06852e7ea5986a.jpg",
+    "static/media/a-very-punchable-face.jpg": "/static/media/a-very-punchable-face.dadcb68ad5d6e645f519.jpg",
+    "static/media/becoming.jpg": "/static/media/becoming.24d018bbe8eafa2fab75.jpg",
+    "static/media/big-dumb-eyes.jpg": "/static/media/big-dumb-eyes.3679d85f12a105255e6f.jpg",
     "static/media/a-corporative-approach-to-content-delivery.png": "/static/media/a-corporative-approach-to-content-delivery.c56c91ee192fe629009c.png",
+    "static/media/who-moved-my-cheese.jpg": "/static/media/who-moved-my-cheese.82b5b3d5e20354aec1a3.jpg",
+    "static/media/magic-pill.jpg": "/static/media/magic-pill.dc94a3f5bed8c0f08759.jpg",
     "static/media/numbers-dont-lie.jpg": "/static/media/numbers-dont-lie.68737530d4b3c7ef8c26.jpg",
     "static/media/filterworld.jpg": "/static/media/filterworld.51a513b5211a6efde605.jpg",
     "static/media/the-art-of-letting-go.jpg": "/static/media/the-art-of-letting-go.3dd16bed724880d4dbf8.jpg",
     "static/media/download-logo.jpg": "/static/media/download-logo.8b84b889e0298fb353cb.jpg",
     "static/media/linkedin-logo.jpg": "/static/media/linkedin-logo.a46a45ceba7e6a9709b8.jpg",
+    "static/media/die-with-zero.jpg": "/static/media/die-with-zero.59d9ae978e94fea3ab85.jpg",
     "static/media/an-ugly-truth.jpg": "/static/media/an-ugly-truth.b37c7006eb93af13f8ab.jpg",
+    "static/media/freakonomics.jpg": "/static/media/freakonomics.01a6a5b37607764c01e5.jpg",
     "static/media/the-code-book.jpg": "/static/media/the-code-book.91c1c4a0b4bc94ec629d.jpg",
     "static/media/the-pheonix-project.jpg": "/static/media/the-pheonix-project.c72a0d63bf6616d3a65d.jpg",
     "static/media/brief-answers-to-the-big-questions.jpg": "/static/media/brief-answers-to-the-big-questions.5d672bbdc727a885d9c2.jpg",
@@ -335,11 +344,12 @@
     "static/media/a-quick-and-easy-guide-to-they-them-pronouns.jpg": "/static/media/a-quick-and-easy-guide-to-they-them-pronouns.5faffd024742c0f6bcb7.jpg",
     "static/media/bad-blood.jpg": "/static/media/bad-blood.8bad34fa5ce36aa57b17.jpg",
     "static/media/github-logo-hover.jpg": "/static/media/github-logo-hover.a620fcbb3011f3be87a3.jpg",
+    "static/media/indistractable.jpg": "/static/media/indistractable.b6d65bd9b4cc3d0f3bdb.jpg",
     "static/media/the-art-of-thinking-clearly.jpg": "/static/media/the-art-of-thinking-clearly.b169c2fec7c61dc0c129.jpg",
     "static/media/memoji.png": "/static/media/memoji.9c0c4d8ae696811158d9.png",
     "index.html": "/index.html",
     "main.e153a6af.css.map": "/static/css/main.e153a6af.css.map",
-    "main.e4854517.js.map": "/static/js/main.e4854517.js.map",
+    "main.291bebe1.js.map": "/static/js/main.291bebe1.js.map",
     "refractor-core-import.cc6277a2.chunk.js.map": "/static/js/react-syntax-highlighter/refractor-core-import.cc6277a2.chunk.js.map",
     "react-syntax-highlighter_languages_refractor_abap.5aedfaac.chunk.js.map": "/static/js/react-syntax-highlighter_languages_refractor_abap.5aedfaac.chunk.js.map",
     "react-syntax-highlighter_languages_refractor_abnf.4dcd7352.chunk.js.map": "/static/js/react-syntax-highlighter_languages_refractor_abnf.4dcd7352.chunk.js.map",
@@ -622,6 +632,6 @@
   },
   "entrypoints": [
     "static/css/main.e153a6af.css",
-    "static/js/main.e4854517.js"
+    "static/js/main.291bebe1.js"
   ]
 }
